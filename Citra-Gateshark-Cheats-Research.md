@@ -1,8 +1,7 @@
 Things you will need: 
-* Citra build with Gateshark cheat support 
-(Currently Citra Bleeding Edge 150 at the time of writing this)
-*Cheat Engine: http://www.cheatengine.org/aboutce.php
-*Basic knowledge of creating codes
+* Citra build with Gateshark cheat support
+* Cheat Engine: http://www.cheatengine.org/aboutce.php
+* Basic knowledge of creating codes
 
 Step 1: (Preparation)
 Find a pre-made Gateshark code for the game you wish make codes for (THE SIMPLER THE BETTER). 
